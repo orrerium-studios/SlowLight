@@ -101,5 +101,11 @@ Orrerium Studios project, moved into the `orrerium-project-template` layout on 2
 | `docs\PROPOSALS.md` | Proposals waiting for JP's ruling, each citing its industry standard. |
 | `DEFINITION_OF_DONE.md` | The steps, tools and pass criteria that make a deliverable done in this project. |
 | `scripts\verify_structure.py` | Fails loudly when any of the above is missing or has drifted from the template. |
+| `index.html`, `app.html`, `app.js`, `sw.js` | The site's page, the app's page, its program and its service worker. The website and the desktop app load them from the top of the repository. |
+| `icon.svg`, `manifest.webmanifest` | The app's icon and its web manifest, which the pages load from beside them. |
+| `assets\` | The demo video and the 2 pictures the site shows. |
+| `build\` | The icon the desktop build puts on the installer. |
+| `electron\` | The desktop app's own start program and its preload script. |
+| `android\` | The Android app's project. |
 
 Release branch: `main` (GitHub Pages and the CI builds run from it). Working branch: `working`. Only `main` is built and shipped, and only after JP approves the merge.
